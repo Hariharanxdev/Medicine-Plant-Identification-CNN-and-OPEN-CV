@@ -1,0 +1,49 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environment
+venv/
+env/
+.venv/
+
+# Django
+*.log
+db.sqlite3
+media/
+backend/media/
+
+# Python cache
+.pytest_cache/
+.mypy_cache/
+
+# TensorFlow / Keras
+*.h5
+*.keras
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Node
+node_modules/
+frontend-app/node_modules/
+frontend/node_modules/
+
+# Build
+dist/
+build/
+
+# Environment variables
+.env
+.env.*
+
+# Uploaded/test generated files
+backend/media/uploads/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
