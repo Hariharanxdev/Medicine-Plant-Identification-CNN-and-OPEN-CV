@@ -4,12 +4,12 @@ An AI-powered web application for identifying medicinal plants using **CNN/Mobil
 
 ## ✨ Features
 
- Medicinal plant identification
- Image upload & live camera prediction
- Confidence-based prediction
- Scientific name & medicinal uses
- Downloadable PDF report
- Responsive React interface
+ - Medicinal plant identification
+ - Image upload & live camera prediction
+ - Confidence-based prediction
+ - Scientific name & medicinal uses
+ - Downloadable PDF report
+ - Responsive React interface
 
 ## 🛠️ Tech Stack
 
