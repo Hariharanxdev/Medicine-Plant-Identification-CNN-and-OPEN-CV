@@ -37,3 +37,40 @@ Image Upload / Live Camera
 Plant Information & Results
           ↓
      PDF Report
+📸 Plant Identification
+
+The application allows users to upload a plant image or use their device camera. The image is processed using OpenCV and passed to the trained CNN/MobileNetV2 model for classification.
+
+📊 Prediction Result
+
+The application provides:
+
+Plant name
+Prediction confidence
+Scientific name
+Medicinal uses
+Downloadable PDF report
+🏗️ Project Structure
+Medicinal-Plant-Identifier/
+│
+├── backend/
+│   ├── ai/
+│   ├── api/
+│   ├── preprocessing/
+│   ├── services/
+│   └── manage.py
+│
+├── frontend-app/
+│   └── src/
+│
+├── training/
+├── test_images/
+├── predict.py
+└── README.md
+
+🚀 Running the Project
+Backend
+cd backend
+python -m venv venv
+
+Activate the virtual environment:
